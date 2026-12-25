@@ -31,10 +31,11 @@ hello/batch/order/slot stream, so both grader executions agree.
 
 ## Local evidence
 
-Backtested on the kit's dev window with the kit's local replay sim:
-**+3.23 SOL** net over the full 24h dev set (146 fills, 42 round
-trips, 41 coins, max drawdown 1.6%, beating the 0 SOL hold-cash
-baseline and the kit momentum pilot's -9.39 SOL). All four
+Graded on the kit's dev window with the kit's `grade-local`:
+**+3.06 SOL** net PnL over the full 24h dev set (144 fills, 42 round
+trips, 41 coins, max drawdown 1.5%, guardrails met; +2.57 SOL at 2x
+fees), beating the 0 SOL hold-cash baseline and the kit momentum
+pilot's -9.39 SOL in the local replay sim. In that sim all four
 consecutive 6h slices were positive (+1.60, +0.03, +0.53, +0.19 SOL),
 each clearing the 20 round-trip guardrail.
 
