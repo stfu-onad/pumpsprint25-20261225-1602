@@ -46,4 +46,6 @@ node main.ts
 ```
 
 speaks `agent-fun/replay/v2` on stdin/stdout via the vendored
-make.fun shim in `vendor/makefun-bot.ts`; logic is in `strategy.ts`.
+make.fun shim in `vendor/makefun-bot.ts`; logic is in `strategy.ts`,
+with parameters in `params.ts`, flow tracking in `flow.ts`, and exit /
+sizing rules in `risk.ts`.
